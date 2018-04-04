@@ -1,1 +1,0 @@
-![](file:///C:/Users/User/Documents/NetBeansProjects/Assg2STIW3054/result.PNG)
